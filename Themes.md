@@ -19,5 +19,5 @@ a colour: red is danger and green is success in every theme.
 
 ## Fonts
 
-Realm is set in Cinzel Decorative, Cinzel and EB Garamond, shipped with the module under the
+Realm is set in Cinzel Decorative, Cinzel and Alegreya Sans, shipped with the module under the
 SIL Open Font License. Nothing is fetched from the web.
