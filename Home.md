@@ -23,6 +23,7 @@ of each. It is system agnostic and ships no maps or book content.
 | [Turns](Turns) | Save the map as it stands, play it back |
 | [Who sees what](Who-Sees-What) | Visibility, players' own pins |
 | [Map packages](Map-Packages) | Import a whole map from a folder |
+| [Themes](Themes) | Night City or Realm (high fantasy), light and accent |
 
 ## Conventions in this guide
 
