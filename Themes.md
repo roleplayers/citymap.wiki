@@ -19,6 +19,5 @@ a colour: red is danger and green is success in every theme.
 
 ## Fonts
 
-Realm is drawn in Cinzel Decorative, Cinzel and EB Garamond. Until those fonts are
-bundled with the module it falls back to Palatino, Book Antiqua or Georgia, which most
-systems have.
+Realm is set in Cinzel Decorative, Cinzel and EB Garamond, shipped with the module under the
+SIL Open Font License. Nothing is fetched from the web.
